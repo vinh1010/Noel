@@ -1,69 +1,171 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Liên hệ</title>
-<meta name="claude:search" content="Trang liên hệ cá nhân chủ đề Giáng sinh (Christmas contact page, danh thiếp online). Người xem gọi điện, sao chép số điện thoại hoặc mở trang Facebook. Cảnh đêm tuyết rơi màu xanh thông, có cây thông nhấp nháy đèn, hộp quà và bánh gừng.">
+<meta name="claude:search" content="Trang liên hệ cá nhân kèm lời chúc Giáng sinh (3D Christmas card, contact page, danh thiếp online). Người xem xoay cảnh 3D có cây thông, người tuyết, bánh gừng và hộp quà, bấm để đọc lời chúc khác, gọi điện, sao chép số hoặc mở Facebook. Nền đêm xanh thông, tuyết rơi.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3b31">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Lobster&display=swap">
 <style>
 :root{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;background:#0f4a3c;color:#3a1216;font:17px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+body{margin:0;background:#0b3b31;color:#3a1216;font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 :focus-visible{outline:3px solid #ffd166;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
-#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
-@keyframes fall{to{transform:translate(40px,105vh)}}
-header{text-align:center;padding:36px 16px 0;color:#fff}
-h1{margin:0;font:400 clamp(40px,12vw,56px)/1.15 Lobster,"Be Vietnam Pro",cursive}
-header p{margin:6px 0 0;color:#d8efe4}
-.pic{display:block;width:100%;max-width:620px;margin:0 auto -2px}
-.l{animation:blink 1.8s ease-in-out infinite alternate}
-.l:nth-child(2n){animation-delay:-.9s}.l:nth-child(3n){animation-delay:-1.4s}
-@keyframes blink{from{opacity:.35}to{opacity:1}}
+.hero{position:relative;height:min(74vh,640px);min-height:460px;background:radial-gradient(circle at 50% 62%,#2c8a70 0,#14594a 42%,#0b3b31 78%);overflow:hidden}
+.hero header{position:absolute;inset:0 0 auto;text-align:center;padding:26px 16px 0;color:#fff;pointer-events:none;z-index:2}
+h1{margin:0;font:400 clamp(40px,12vw,60px)/1.15 Lobster,"Be Vietnam Pro",cursive;text-shadow:0 2px 0 #b51f2f,0 5px 14px #0006}
+.hero p{margin:4px 0 0;color:#d8efe4;font-size:15px}
+#c{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
 </style>
-<header><h1>Giáng sinh an lành</h1><p>Gọi điện hoặc nhắn qua Facebook cho mình nhé.</p></header>
-<svg class="pic" viewBox="0 0 440 290" aria-hidden="true">
-<circle cx="360" cy="58" r="30" fill="#fff3cf"/>
-<path d="M0 230q60-50 130-20t150-15 160 15v80H0z" fill="#2f7a66"/>
-<g fill="#1a5e4d"><path d="M40 235l22-60 22 60zM360 230l20-55 20 55zM398 238l16-42 16 42z"/></g>
-<path d="M0 262q110-34 220-14t220-6v50H0z" fill="#fffaf2"/>
-<rect x="208" y="226" width="24" height="32" fill="#7a4526"/>
-<g fill="#1f8a5b"><path d="M220 122l84 112q-84 20-168 0z"/><path d="M220 82l66 92q-66 18-132 0z" fill="#27a06a"/><path d="M220 46l46 70q-46 14-92 0z" fill="#33b77b"/></g>
-<g fill="none" stroke="#fffaf2" stroke-width="4" stroke-linecap="round"><path d="M182 108q40 18 72-4M166 164q56 24 106-6M150 222q74 24 138-6"/></g>
-<path d="M220 20l7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2z" fill="#ffd166"/>
-<g id="lights"><circle class="l" cx="204" cy="96" r="6" fill="#ff5a5f"/><circle class="l" cx="236" cy="92" r="6" fill="#ffd166"/><circle class="l" cx="190" cy="146" r="7" fill="#ffd166"/><circle class="l" cx="222" cy="150" r="7" fill="#ff5a5f"/><circle class="l" cx="252" cy="142" r="7" fill="#8fe3ff"/><circle class="l" cx="174" cy="204" r="8" fill="#ff5a5f"/><circle class="l" cx="210" cy="208" r="8" fill="#8fe3ff"/><circle class="l" cx="244" cy="204" r="8" fill="#ffd166"/><circle class="l" cx="274" cy="202" r="8" fill="#ff5a5f"/></g>
-<g transform="translate(296 218)"><rect width="56" height="44" rx="3" fill="#d62839"/><rect x="-4" y="-10" width="64" height="14" rx="3" fill="#ef4455"/><path d="M23-10h10v54H23z" fill="#ffd166"/><path d="M28-10c-26-22-28 2 0 0 28 2 26-22 0 0z" fill="none" stroke="#ffd166" stroke-width="5"/></g>
-<g transform="translate(100 214)"><g stroke="#b86b34" stroke-width="20" stroke-linecap="round"><path d="M0 2v24M-28 4H28M-3 26l-13 24M3 26l13 24"/></g><circle cy="-24" r="23" fill="#b86b34"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M-10-17q10 10 20 0M-31-3v14M31-3v14M-23 46l12 6M23 46l-12 6"/></g><g fill="#3a1216"><circle cx="-8" cy="-28" r="3"/><circle cx="8" cy="-28" r="3"/></g><path d="M-13-3q13 7 26 0" stroke="#d62839" stroke-width="7" fill="none" stroke-linecap="round"/><circle cy="13" r="3.5" fill="#fff"/><circle cy="25" r="3.5" fill="#fff"/></g>
-</svg>
+<div class="hero"><header><h1>Giáng sinh an lành</h1><p id="tip">Vuốt ngang để xoay cảnh</p></header><canvas id="c" role="img" aria-label="Cảnh 3D: cây thông Noel, người tuyết, bánh gừng và hộp quà trong tuyết"></canvas></div>
 <style>
-main{flex:1;background:#fffaf2;padding:8px 16px 40px}
-.box{max-width:440px;margin:0 auto;position:relative;z-index:4}
-.c{background:#fff;border:2px solid #f0d9c8;border-radius:20px;padding:18px;margin-top:14px}
-.c p{margin:0}
-.num{font-size:30px;font-weight:800;color:#b51f2f;font-variant-numeric:tabular-nums}
-.btns{display:flex;gap:10px;margin-top:10px}
-.b{flex:1;min-height:50px;display:grid;place-items:center;border-radius:14px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;cursor:pointer;padding:0 10px;background:#c22335;color:#fff;border:0}
-button.b{background:#fff;color:#0f5c48;border:2px solid #0f5c48}
-.fb{background:#0f5c48;margin-top:10px}
+main{max-width:480px;margin:-34px auto 0;padding:0 16px 44px;position:relative;z-index:3;display:grid;gap:18px}
+.c{background:#fffaf2;border-radius:24px;padding:22px 20px;box-shadow:0 7px 0 #d9c3ae,0 18px 30px #0005}
+.h{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:18px;font-weight:800}
+.h span{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:#c22335;box-shadow:inset 0 -4px 0 #0003,inset 0 3px 0 #fff4}
+.h .g{background:#0f6b52}.h .f{background:#1866d6}
+#w{margin:0;font-size:19px;min-height:8em;transition:opacity .25s}
+.num{margin:0;font-size:31px;font-weight:800;color:#b51f2f;font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:12px;margin-top:12px}
+.b{flex:1;min-height:54px;display:flex;align-items:center;justify-content:center;gap:9px;border-radius:16px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;cursor:pointer;padding:0 8px;border:0;color:#fff;background:#c22335;box-shadow:0 5px 0 #7f1220;transition:transform .1s,box-shadow .1s}
+.b:active{transform:translateY(4px);box-shadow:0 1px 0 #7f1220}
+.b.g{background:#0f6b52;box-shadow:0 5px 0 #07402f}
+.b.f{background:#1866d6;box-shadow:0 5px 0 #0d3f8a}
+.b.y{background:#ffd166;color:#4a2505;box-shadow:0 5px 0 #c58f1f;width:100%;margin-top:14px}
 </style>
-<main><div class="box">
-<div class="c"><p>Điện thoại</p><p class="num">0971 976 699</p><div class="btns"><a class="b" href="tel:+84971976699">Gọi điện</a><button class="b" id="copy" type="button" aria-live="polite">Sao chép số</button></div></div>
-<div class="c"><p>Facebook</p><a class="b fb" href="https://www.facebook.com/share/1FdXuCwA6X/" target="_blank" rel="noopener">Mở trang Facebook</a></div>
-</div></main>
-<div id="snow" aria-hidden="true"></div>
+<main>
+<div class="c"><p class="h"><span><svg class="i" viewBox="0 0 24 24"><path d="M12 20.5C5 16 3 12.500 3 9a4.500 4.500 0 0 1 9-1.200A4.500 4.500 0 0 1 21 9c0 3.500-2 7-9 11.500z"/></svg></span>Gửi bạn</p>
+<p id="w" aria-live="polite">Bạn đã làm tốt lắm rồi. Những cố gắng lặng lẽ của bạn, vẫn luôn có người nhìn thấy và trân trọng. Chúc bạn một mùa Giáng sinh thật ấm áp!</p>
+<button class="b y" id="more" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C7 9 6 3 9 3s3 6 3 6 0-6 3-6 2 6-3 6z"/></svg>Mở lời chúc khác</button></div>
+<div class="c"><p class="h"><span class="g"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>Điện thoại</p>
+<p class="num">0971 976 699</p>
+<div class="btns"><a class="b" href="tel:+84971976699"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Gọi điện</a><button class="b g" id="copy" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M9 9h11v12H9zM5 15H4V3h11v2"/></svg><span aria-live="polite">Sao chép</span></button></div></div>
+<div class="c"><p class="h"><span class="f"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8.500 8.500 0 0 1-12.500 7.500L3 21l1.500-5A8.500 8.500 0 1 1 21 12zM8.500 12h.01M12 12h.01M15.500 12h.01"/></svg></span>Facebook</p>
+<a class="b f" href="https://www.facebook.com/share/1FdXuCwA6X/" target="_blank" rel="noopener">Mở trang Facebook<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</main>
 <script>{
-const b=document.getElementById('copy');
-b.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('0971976699');b.textContent='Đã sao chép'}
-  catch{b.textContent='Giữ vào số để chép'}
-  setTimeout(()=>b.textContent='Sao chép số',2500);
+const $=i=>document.getElementById(i),t=$('copy').querySelector('span');
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('0971976699');t.textContent='Đã chép'}
+  catch{t.textContent='Giữ số để chép'}
+  setTimeout(()=>t.textContent='Sao chép',2500);
 });
-const r=Math.random;
-document.getElementById('snow').innerHTML=Array.from({length:40},()=>{
-  const s=3+r()*5,d=7+r()*9;
-  return `<i style="left:${r()*100}%;width:${s}px;height:${s}px;opacity:${.5+r()*.5};animation-duration:${d}s;animation-delay:-${r()*d}s"></i>`;
-}).join('');
+const W=[$('w').textContent,
+'Cảm ơn bạn vì đã ở đây. Có bạn, những ngày đi làm bình thường cũng trở nên dễ thương hơn.',
+'Năm qua chắc có những ngày bạn rất mệt. Cảm ơn bạn vì đã không bỏ cuộc. Giáng sinh này nhớ nghỉ ngơi thật nhiều nhé!',
+'Chúc bạn năm mới có nhiều niềm vui nhỏ mỗi ngày, và luôn có người để kể cho nghe.',
+'Bạn không cần phải hoàn hảo đâu. Bạn của hôm nay đã đủ để được yêu thương rồi.'];
+let k=0;
+$('more').addEventListener('click',()=>{k=(k+1)%W.length;$('w').style.opacity=0;setTimeout(()=>{$('w').textContent=W[k];$('w').style.opacity=1},250);self.cheer?.()});
+}</script>
+<script>{
+const cv=document.getElementById('c'),{sin,cos,PI,max,min,hypot,random:rnd}=Math,TAU=PI*2;
+// ma trận 4x4 (theo cột)
+const mul=(a,b)=>{const o=[];for(let c=0;c<4;c++)for(let r=0;r<4;r++)o[c*4+r]=a[r]*b[c*4]+a[4+r]*b[c*4+1]+a[8+r]*b[c*4+2]+a[12+r]*b[c*4+3];return o};
+const mv=(x,y,z)=>[1,0,0,0,0,1,0,0,0,0,1,0,x,y,z,1],sc=(x,y=x,z=x)=>[x,0,0,0,0,y,0,0,0,0,z,0,0,0,0,1];
+const rx=a=>[1,0,0,0,0,cos(a),sin(a),0,0,-sin(a),cos(a),0,0,0,0,1],ry=a=>[cos(a),0,-sin(a),0,0,1,0,0,sin(a),0,cos(a),0,0,0,0,1],rz=a=>[cos(a),sin(a),0,0,-sin(a),cos(a),0,0,0,0,1,0,0,0,0,1];
+const M=(...m)=>m.reduce(mul),ap=(m,[x,y,z])=>[m[0]*x+m[4]*y+m[8]*z+m[12],m[1]*x+m[5]*y+m[9]*z+m[13],m[2]*x+m[6]*y+m[10]*z+m[14]];
+const crs=(a,b,c)=>{const u=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],v=[c[0]-a[0],c[1]-a[1],c[2]-a[2]],n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=hypot(...n)||1;return n.map(q=>q/l)};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+// lưới: vị trí, pháp tuyến, màu, độ bóng, nhịp nháy
+let D=[],nodes=[],at,shine=.2,ph=-1;
+const node=(m,f)=>{at=sc(1);const s=D.length/11;f();const n={s,n:D.length/11-s,m};nodes.push(n);return n};
+const vx=(p,n,c)=>D.push(...p,...n,...c,shine,ph);
+const tri=(a,b,c,col)=>{[a,b,c]=[a,b,c].map(p=>ap(at,p));const n=crs(a,b,c);vx(a,n,col);vx(b,n,col);vx(c,n,col)};
+const surf=(m,f,nu,nv,col)=>{const T=mul(at,m),P=(u,v)=>ap(T,f(u,v)),e=1e-3,g=[];
+  for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){const u=i/nu,v=min(.998,max(.002,j/nv)),p=P(u,j/nv);g.push([p,crs(P(u,v),P(u+e,v),P(u,v+e)),typeof col=='function'?col(u,v):col])}
+  for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const a=j*(nu+1)+i,b=a+1,c=a+nu+1,d=c+1;for(const k of[a,b,c,b,d,c])vx(...g[k])}};
+const ball=(r,c,x,y,z,s=[1,1,1])=>surf(M(mv(x,y,z),sc(r*s[0],r*s[1],r*s[2])),(u,v)=>[sin(v*PI)*cos(u*TAU),cos(v*PI),sin(v*PI)*sin(u*TAU)],r>.2?32:14,r>.2?20:9,c);
+const lathe=(m,pts,c,n=32)=>{for(let i=1;i<pts.length;i++){const[a,b]=[pts[i-1],pts[i]];surf(m,(u,v)=>{const r=max(.0005,a[0]+(b[0]-a[0])*v);return[r*cos(u*TAU),a[1]+(b[1]-a[1])*v,r*sin(u*TAU)]},n,1,c)}};
+const cyl=(m,r1,r2,h,c,n)=>lathe(m,[[0,h/2],[r1,h/2],[r2,-h/2],[0,-h/2]],c,n);
+const torus=(m,R,r,c,arc=TAU,n=36)=>surf(m,(u,v)=>[(R+r*cos(v*TAU))*cos(u*arc),(R+r*cos(v*TAU))*sin(u*arc),r*sin(v*TAU)],n,10,c);
+const box=(m,w,h,d,c)=>{const s=at;at=mul(at,m);w/=2;h/=2;d/=2;const q=(a,b,e,f)=>{tri(a,b,e,c);tri(a,e,f,c)};
+  for(const k of[-1,1]){q([-w,-h,k*d],[w,-h,k*d],[w,h,k*d],[-w,h,k*d]);q([k*w,-h,-d],[k*w,h,-d],[k*w,h,d],[k*w,-h,d]);q([-w,k*h,-d],[w,k*h,-d],[w,k*h,d],[-w,k*h,d])}at=s};
+const white=[1,1,1],red=hex('#dc2a3c'),gold=hex('#ffc93c'),dark=hex('#2b1b1a'),wood=hex('#7a4526'),I=sc(1);
+const put=(x,y,z,s,r,f)=>{const o=at;at=M(at,mv(x,y,z),ry(r),sc(s));f();at=o};
+const gift=(c,r)=>{shine=.35;box(mv(0,.4,0),1,.8,1,c);box(mv(0,.86,0),1.12,.2,1.12,c);box(mv(0,.485,0),.2,.98,1.14,r);box(mv(0,.485,0),1.14,.98,.2,r);
+  for(const d of[-1,1])torus(M(mv(d*.2,1.1,0),rz(d*.5),sc(1,.75,1)),.18,.055,r);ball(.08,r,0,1.02,0)};
+const cane=()=>{shine=.6;const P=t=>t<.6?[0,t/.6*1.1,0]:[.24-.24*cos((t-.6)/.4*PI*1.08),1.1+.24*sin((t-.6)/.4*PI*1.08),0];
+  surf(I,(u,v)=>{const p=P(v),q=P(min(1,v+.01)),o=P(max(0,v-.01)),a=Math.atan2(q[1]-o[1],q[0]-o[0])-PI/2,c=cos(u*TAU)*.08;return[p[0]+c*cos(a),p[1]+c*sin(a),sin(u*TAU)*.08]},16,90,(u,v)=>((v*9+u)%1+1)%1<.45?red:white);ball(.08,white,...P(1))};
+const cols=['#ff4d5a','#ffd166','#5fd4ff','#ff8fc7','#fff6df'].map(hex);
+const tree=node(I,()=>{
+  shine=.05;ph=-2;lathe(I,[[0,0],[1.8,0],[3.2,0],[3.45,-.06],[3.6,-.2],[3.5,-.4],[0,-.45]],white,64);ph=-1;
+  cyl(mv(0,.35,0),.24,.3,.8,wood);
+  [[.65,1.7,1.6,'#14694a'],[1.5,1.38,1.45,'#1a7d57'],[2.3,1.05,1.3,'#219066'],[3.05,.72,1.15,'#2aa676']].forEach(([y,r,h,c],l)=>{
+    c=hex(c);const n=28,e=i=>{const a=i/n*TAU;return i%2?[sin(a)*r,y-.12,cos(a)*r]:[sin(a)*r*.87,y,cos(a)*r*.87]},top=[0,y+h,0];shine=.1;
+    for(let i=0;i<n;i++){tri(top,e(i),e(i+1),c);tri([0,y+.12,0],e(i),e(i+1),c.map(v=>v*.6));
+      const s=(k,t)=>e(k).map((v,j)=>top[j]+(v-top[j])*t+(j==1?.03:0));tri(top.map((v,j)=>v+(j==1?.05:0)),s(i,i%2?.42:.3),s(i+1,i%2?.3:.42),white)}
+    shine=.7;torus(M(mv(0,y+h*.27,0),rx(PI/2)),r*.735,.028,gold,TAU,60);
+    const k=10-l*2;for(let i=0;i<k;i++){const a=i/k*TAU+l*.5;shine=.9;ph=i*1.7+l;ball(.12-l*.01,cols[(i+l)%5],sin(a)*r*.95,y-.08,cos(a)*r*.95)}ph=-1});
+  put(.45,0,2.25,.5,-.3,()=>gift(hex('#2f6fdb'),white));put(-2.05,0,-1.1,.75,.7,()=>gift(hex('#ffb627'),red));put(1.1,0,-2.15,.7,.2,()=>gift(hex('#8d4fd1'),gold));
+  put(-2.75,0,.3,.95,.3,cane);put(2.5,0,-1.3,.95,-.6,cane);put(-.5,0,2.75,.62,.2,cane)});
+const star=node(I,()=>{shine=.8;ph=0;const p=i=>{const a=i*PI/5,q=i%2?.19:.45;return[sin(a)*q,cos(a)*q,0]},c=hex('#ffd43b');for(let i=0;i<10;i++)for(const z of[.16,-.16])tri([0,0,z],p(i),p(i+1),c);ph=-1});
+const g0=node(I,()=>gift(red,gold));
+const sm=node(I,()=>{shine=.05;ball(.62,white,0,.55,0);ball(.45,white,0,1.33,0);ball(.34,white,0,1.93,0);
+  shine=.6;for(const x of[-.12,.12])ball(.047,dark,x,2.01,.31);for(const y of[1.2,1.4])ball(.05,dark,0,y,.44);
+  shine=.2;lathe(M(mv(0,1.92,.3),rx(PI/2)),[[.065,0],[0,.36]],hex('#ff8a1f'),12);
+  torus(M(mv(0,1.65,0),rx(PI/2)),.31,.09,red);box(M(mv(.17,1.4,.44),rx(-.12)),.16,.5,.07,red);
+  cyl(mv(0,2.2,0),.42,.42,.05,dark);cyl(mv(0,2.42,0),.26,.28,.42,dark);cyl(mv(0,2.27,0),.288,.29,.1,red);
+  for(const d of[-1,1])cyl(M(mv(d*.7,1.5,0),rz(-d)),.03,.04,.75,wood,8)});
+const gb=node(I,()=>{shine=.12;const c=hex('#b96c33'),disc=(r,x,y)=>lathe(M(mv(x,y,0),rx(PI/2)),[[0,.13],[r-.04,.13],[r,.08],[r,-.08],[r-.04,-.13],[0,-.13]],c);
+  const limb=(x1,y1,x2,y2,r)=>{box(M(mv((x1+x2)/2,(y1+y2)/2,0),rz(-Math.atan2(x2-x1,y2-y1))),r*2-.02,hypot(x2-x1,y2-y1),.24,c);disc(r,x2,y2)};
+  disc(.42,0,1.62);disc(.36,0,.98);disc(.3,0,.72);for(const d of[-1,1]){limb(0,1.12,d*.6,1.25,.16);limb(d*.1,.7,d*.3,.18,.18);
+    shine=.5;ball(.05,dark,d*.14,1.7,.13);shine=.12;box(mv(d*.58,1.25,.13),.05,.28,.05,white);box(mv(d*.29,.27,.13),.3,.05,.05,white);
+    lathe(M(mv(d*.24,1.2,.17),rz(d*PI/2),sc(1,1,.6)),[[.13,0],[0,.24]].map(([r,y])=>[r,y]),red,16)}
+  for(const y of[.72,.95])ball(.055,white,0,y,.14);torus(M(mv(0,1.6,.14),rz(PI)),.17,.028,white,PI);ball(.07,red,0,1.2,.17)});
+
+const start=()=>{
+const gl=cv.getContext('webgl',{antialias:true,alpha:true});if(!gl)throw Error('no webgl');
+const prog=(v,f)=>{const p=gl.createProgram();[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,'precision highp float;'+f]].forEach(([t,s])=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(p,o)});gl.linkProgram(p);
+  if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error('link');return new Proxy({p},{get:(o,k)=>k in o?o[k]:o[k]=k[0]=='a'?gl.getAttribLocation(p,k):gl.getUniformLocation(p,k)})};
+const A=prog(`attribute vec3 aP,aN,aC;attribute vec2 aE;uniform mat4 uV,uM;varying vec3 p,n,c,o;varying vec2 e;void main(){o=aP;vec4 w=uM*vec4(aP,1.);p=w.xyz;n=mat3(uM[0].xyz,uM[1].xyz,uM[2].xyz)*aN;c=aC;e=aE;gl_Position=uV*w;}`,
+`varying vec3 p,n,c,o;varying vec2 e;uniform vec3 uE;uniform float uT;uniform vec3 uB[9];
+void main(){vec3 N=normalize(n),V=normalize(uE-p),L=normalize(vec3(.5,.8,.62));if(dot(N,V)<0.)N=-N;
+vec3 k=pow(c,vec3(2.2));float d=max(dot(N,L),0.);
+vec3 l=mix(vec3(.12,.2,.2),vec3(.42,.52,.58),N.y*.5+.5)+vec3(1.,.9,.74)*d*.78;
+vec3 g=vec3(0.,2.6,2.4)-p;l+=vec3(1.,.55,.2)*max(dot(N,normalize(g)),0.)*.55/(1.+dot(g,g)*.35);
+if(e.y<-1.5)for(int i=0;i<9;i++){float q=length(o.xz-uB[i].xy)/uB[i].z;l*=1.-.5*(1.-smoothstep(.35,1.,q));}
+vec3 r=k*l;r+=vec3(1.,.95,.85)*e.x*.7*pow(max(dot(N,normalize(L+V)),0.),mix(12.,70.,e.x));
+r+=k*.25*pow(1.-max(dot(N,V),0.),3.);
+if(e.y>-.5)r+=k*(.25+.4*(1.+sin(uT*2.5+e.y)));
+gl_FragColor=vec4(pow(min(r,1.),vec3(.4545)),1.);}`);
+const B=prog(`attribute vec4 aQ;uniform mat4 uV;uniform float uS;varying float z;void main(){gl_Position=uV*vec4(aQ.xyz,1.);gl_PointSize=aQ.w*uS/gl_Position.w;}`,
+`uniform vec4 uC;void main(){float a=(1.-smoothstep(.2,.5,length(gl_PointCoord-.5)))*uC.a;gl_FragColor=vec4(uC.rgb*a,a);}`);
+const vb=gl.createBuffer(),pb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(D),gl.STATIC_DRAW);D=[];
+gl.enable(gl.DEPTH_TEST);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+const fl=new Float32Array(260*4).map((_,i)=>[(rnd()-.5)*9,rnd()*8-.6,(rnd()-.5)*9,.05+rnd()*.09][i%4]),cf=new Float32Array(360),vel=[];let life=0;
+self.cheer=()=>{life=1.6;for(let i=0;i<90;i++){cf.set([0,4.6,0,.2],i*4);const a=rnd()*TAU,s=rnd()*3;vel[i]=[sin(a)*s,rnd()*3,cos(a)*s]}};
+let VP,eye,W,H;
+const size=()=>{const q=min(devicePixelRatio||1,2);W=cv.width=max(1,cv.clientWidth*q|0);H=cv.height=max(1,cv.clientHeight*q|0);const as=W/H,d=max(14,10.6/as),f=1/Math.tan(.279),tilt=.13;
+  eye=[0,2.75+d*sin(tilt),d*cos(tilt)];VP=M([f/as,0,0,0,0,f,0,0,0,0,-1.02,-1,0,0,-2.02,0],mv(0,0,-d),rx(tilt),mv(0,-2.75,0))};
+const pts=(a,n,c)=>{gl.bindBuffer(gl.ARRAY_BUFFER,pb);gl.bufferData(gl.ARRAY_BUFFER,a,gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(B.aQ);gl.vertexAttribPointer(B.aQ,4,gl.FLOAT,false,0,0);gl.uniform4fv(B.uC,c);gl.drawArrays(gl.POINTS,0,n)};
+const blobs=[0,0,2.1,1.25,1.75,.75,.45,2.25,.5,-2.05,-1.1,.8,1.1,-2.15,.75,2.2,.35,.8,-1.75,1.5,.75,-2.75,.3,.22,2.5,-1.3,.22];
+const draw=(c,rot)=>{
+  gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(A.p);gl.disable(gl.BLEND);gl.depthMask(true);gl.bindBuffer(gl.ARRAY_BUFFER,vb);
+  [['aP',3,0],['aN',3,12],['aC',3,24],['aE',2,36]].forEach(([k,n,o])=>{gl.enableVertexAttribArray(A[k]);gl.vertexAttribPointer(A[k],n,gl.FLOAT,false,44,o)});
+  gl.uniformMatrix4fv(A.uV,false,VP);gl.uniform3fv(A.uE,eye);gl.uniform1f(A.uT,c);gl.uniform3fv(gl.getUniformLocation(A.p,'uB'),blobs);
+  star.m=M(mv(0,4.55,0),ry(c*1.2));g0.m=M(mv(1.25,max(0,sin(c*2.4))**6*.25,1.75),ry(.4),sc(.72));
+  sm.m=M(mv(2.2,0,.35),ry(.35),rz(sin(c*1.6)*.03),sc(.8));gb.m=M(mv(-1.75,0,1.5),ry(-.35),rz(sin(c*2.2)*.06),sc(.85));
+  const G=ry(rot);for(const n of nodes){gl.uniformMatrix4fv(A.uM,false,mul(G,n.m));gl.drawArrays(gl.TRIANGLES,n.s,n.n)}
+  gl.useProgram(B.p);gl.enable(gl.BLEND);gl.depthMask(false);gl.uniformMatrix4fv(B.uV,false,VP);gl.uniform1f(B.uS,H*1.75);
+  pts(fl,260,[1,1,1,.95]);if(life>0)pts(cf,90,[1,.83,.35,min(1,life)])};
+let drag=null,sp=0,rot=0,seen=true,last=0,clock=0;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ro=new ResizeObserver(()=>{size();draw(clock,rot)});ro.observe(cv);size();
+cv.addEventListener('pointerdown',e=>{drag=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(drag===null)return;sp=(e.clientX-drag)*.011;rot+=sp;drag=e.clientX});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>drag=null);
+const io=new IntersectionObserver(e=>seen=e[e.length-1].isIntersecting);io.observe(cv);
+const loop=now=>{requestAnimationFrame(loop);const dt=min((now-last)/1000,.05);last=now;if(!seen||document.hidden)return;if(!calm)clock+=dt;
+  if(drag===null){rot+=sp;sp*=.94}
+  if(!calm)for(let i=0;i<260;i++){fl[i*4+1]-=dt*(.45+i%5*.12);if(fl[i*4+1]<-.6)fl[i*4+1]=7.4;fl[i*4]+=sin(clock+i)*.0025}
+  if(life>0){life-=dt;for(let i=0;i<90;i++){const v=vel[i];v[1]-=dt*3.5;for(let j=0;j<3;j++)cf[i*4+j]+=v[j]*dt}}
+  draw(clock,rot+sin(clock*.45)*.38)};
+requestAnimationFrame(loop);
+};
+try{start()}catch(e){console.error(e);document.querySelector('.hero').style.cssText='height:190px;min-height:0';cv.remove();document.getElementById('tip').textContent='Có một lời chúc gửi đến bạn'}
 }</script>
 </body></html>
