@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Liên hệ</title>
+<meta name="claude:search" content="Trang liên hệ cá nhân kèm lời chúc Giáng sinh (3D Christmas card, contact page, danh thiếp online). Người xem xoay cảnh 3D có cây thông, người tuyết, bánh gừng và hộp quà, bấm để đọc lời chúc khác, gọi điện, sao chép số hoặc mở Facebook. Nền đêm xanh thông, tuyết rơi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3b31">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Lobster&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0b3b31;color:#3a1216;font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{position:relative;height:min(74vh,640px);min-height:460px;background:radial-gradient(circle at 50% 62%,#2c8a70 0,#14594a 42%,#0b3b31 78%);overflow:hidden}
+.hero header{position:absolute;inset:0 0 auto;text-align:center;padding:26px 16px 0;color:#fff;pointer-events:none;z-index:2}
+h1{margin:0;font:400 clamp(40px,12vw,60px)/1.15 Lobster,"Be Vietnam Pro",cursive;text-shadow:0 2px 0 #b51f2f,0 5px 14px #0006}
+.hero p{margin:4px 0 0;color:#d8efe4;font-size:15px}
+#c{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+</style>
+<div class="hero"><header><h1>Giáng sinh an lành</h1><p id="tip">Vuốt ngang để xoay cảnh</p></header><canvas id="c" role="img" aria-label="Cảnh 3D: cây thông Noel, người tuyết, bánh gừng và hộp quà trong tuyết"></canvas></div>
+<style>
+main{max-width:480px;margin:-34px auto 0;padding:0 16px 44px;position:relative;z-index:3;display:grid;gap:18px}
+.c{background:#fffaf2;border-radius:24px;padding:22px 20px;box-shadow:0 7px 0 #d9c3ae,0 18px 30px #0005}
+.h{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:18px;font-weight:800}
+.h span{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:#c22335;box-shadow:inset 0 -4px 0 #0003,inset 0 3px 0 #fff4}
+.h .g{background:#0f6b52}.h .f{background:#1866d6}
+#w{margin:0;font-size:19px;min-height:8em;transition:opacity .25s}
+.num{margin:0;font-size:31px;font-weight:800;color:#b51f2f;font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:12px;margin-top:12px}
+.b{flex:1;min-height:54px;display:flex;align-items:center;justify-content:center;gap:9px;border-radius:16px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;cursor:pointer;padding:0 8px;border:0;color:#fff;background:#c22335;box-shadow:0 5px 0 #7f1220;transition:transform .1s,box-shadow .1s}
+.b:active{transform:translateY(4px);box-shadow:0 1px 0 #7f1220}
+.b.g{background:#0f6b52;box-shadow:0 5px 0 #07402f}
+.b.f{background:#1866d6;box-shadow:0 5px 0 #0d3f8a}
+.b.y{background:#ffd166;color:#4a2505;box-shadow:0 5px 0 #c58f1f;width:100%;margin-top:14px}
+</style>
+<main>
+<div class="c"><p class="h"><span><svg class="i" viewBox="0 0 24 24"><path d="M12 20.5C5 16 3 12.500 3 9a4.500 4.500 0 0 1 9-1.200A4.500 4.500 0 0 1 21 9c0 3.500-2 7-9 11.500z"/></svg></span>Gửi bạn</p>
+<p id="w" aria-live="polite">Bạn đã làm tốt lắm rồi. Những cố gắng lặng lẽ của bạn, vẫn luôn có người nhìn thấy và trân trọng. Chúc bạn một mùa Giáng sinh thật ấm áp!</p>
+<button class="b y" id="more" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C7 9 6 3 9 3s3 6 3 6 0-6 3-6 2 6-3 6z"/></svg>Mở lời chúc khác</button></div>
+<div class="c"><p class="h"><span class="g"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>Điện thoại</p>
+<p class="num">0971 976 699</p>
+<div class="btns"><a class="b" href="tel:+84971976699"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Gọi điện</a><button class="b g" id="copy" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M9 9h11v12H9zM5 15H4V3h11v2"/></svg><span aria-live="polite">Sao chép</span></button></div></div>
+<div class="c"><p class="h"><span class="f"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8.500 8.500 0 0 1-12.500 7.500L3 21l1.500-5A8.500 8.500 0 1 1 21 12zM8.500 12h.01M12 12h.01M15.500 12h.01"/></svg></span>Facebook</p>
+<a class="b f" href="https://www.facebook.com/share/1FdXuCwA6X/" target="_blank" rel="noopener">Mở trang Facebook<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</main>
+<script>{
+const $=i=>document.getElementById(i),t=$('copy').querySelector('span');
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('0971976699');t.textContent='Đã chép'}
+  catch{t.textContent='Giữ số để chép'}
+  setTimeout(()=>t.textContent='Sao chép',2500);
+});
+const W=[$('w').textContent,
+'Cảm ơn bạn vì đã ở đây. Có bạn, những ngày đi làm bình thường cũng trở nên dễ thương hơn.',
+'Năm qua chắc có những ngày bạn rất mệt. Cảm ơn bạn vì đã không bỏ cuộc. Giáng sinh này nhớ nghỉ ngơi thật nhiều nhé!',
+'Chúc bạn năm mới có nhiều niềm vui nhỏ mỗi ngày, và luôn có người để kể cho nghe.',
+'Bạn không cần phải hoàn hảo đâu. Bạn của hôm nay đã đủ để được yêu thương rồi.'];
+let k=0;
+$('more').addEventListener('click',()=>{k=(k+1)%W.length;$('w').style.opacity=0;setTimeout(()=>{$('w').textContent=W[k];$('w').style.opacity=1},250);self.cheer?.()});
+}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const cv=document.getElementById('c'),T=self.THREE;
+const start=()=>{
+const R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,100),G=new T.Group();S.add(G);
+S.add(new T.HemisphereLight(0xdff5ff,0x3b6a58,.75));
+const sun=new T.DirectionalLight(0xfff0d0,.95);sun.position.set(4,8,6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+Object.assign(sun.shadow.camera,{left:-5,right:5,top:6,bottom:-4});sun.shadow.bias=-.002;S.add(sun);
+const glow=new T.PointLight(0xffb84d,.7,9);glow.position.set(0,3,2.500);S.add(glow);
+const M=(c,o)=>new T.MeshStandardMaterial({color:new T.Color(c).convertSRGBToLinear(),roughness:.6,...o});
+const add=(g,m,x=0,y=0,z=0,p=G)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+const ball=(r,m,x,y,z,p)=>add(new T.SphereGeometry(r,24,18),m,x,y,z,p);
+const grp=(x,y,z,s=1,ry=0)=>{const g=new T.Group();g.position.set(x,y,z);g.scale.setScalar(s);g.rotation.y=ry;G.add(g);return g};
+const snow=M('#ffffff',{roughness:.9}),red=M('#d62839',{roughness:.35}),gold=M('#ffc93c',{roughness:.25,metalness:.35}),dark=M('#2a1a18'),wood=M('#7a4526');
+// nền tuyết
+const base=ball(3.600,snow,0,-.42,0);base.scale.y=.13;base.geometry=new T.SphereGeometry(3.600,64,32);
+// cây thông
+add(new T.CylinderGeometry(.24,.3,.8,16),wood,0,.35,0);
+const cone=(r,h,j)=>{const g=new T.ConeGeometry(r,h,28,1,false),p=g.attributes.position;
+  for(let i=0;i<p.count;i++)if(p.getY(i)<0){const a=Math.atan2(p.getX(i),p.getZ(i)),n=Math.round(a/(Math.PI*2)*28),f=n%2?1:1-j;p.setX(i,p.getX(i)*f);p.setZ(i,p.getZ(i)*f);if(n%2&&Math.hypot(p.getX(i),p.getZ(i))>.01)p.setY(i,p.getY(i)-.12)}
+  g.computeVertexNormals();return g};
+const lights=[],cols=['#ff4d5a','#ffd166','#5fd4ff','#ff8fc7','#ffffff'];
+[[.65,1.700,1.600,'#14694a'],[1.500,1.380,1.450,'#1a7d57'],[2.300,1.050,1.300,'#219066'],[3.050,.72,1.150,'#2aa676']].forEach(([y,r,h,c],l)=>{
+  add(cone(r,h,.12),M(c,{flatShading:true}),0,y+h/2,0);
+  const cap=add(cone(r*.4,h*.4,.25),snow,0,y+h*.815,0);cap.castShadow=false;
+  const ring=add(new T.TorusGeometry(r*.745,.028,8,60),gold,0,y+h*.27,0);ring.rotation.x=Math.PI/2;
+  const n=10-l*2;for(let i=0;i<n;i++){const a=i/n*6.283+l*.5,m=M(cols[(i+l)%5],{roughness:.2,emissive:new T.Color(cols[(i+l)%5]).convertSRGBToLinear()});
+    ball(.115-l*.01,m,Math.sin(a)*r*.93,y-.06,Math.cos(a)*r*.93);lights.push([m,i*1.700+l])}
+});
+const sh=new T.Shape();for(let i=0;i<10;i++){const a=i*Math.PI/5,q=i%2?.17:.4;sh[i?'lineTo':'moveTo'](Math.sin(a)*q,Math.cos(a)*q)}
+const star=add(new T.ExtrudeGeometry(sh,{depth:.1,bevelSize:.04,bevelThickness:.05,bevelSegments:2}),M('#ffd43b',{emissive:0xa86a00,roughness:.3}),0,4.500,-.05);
+// hộp quà
+const gift=(x,z,s,c,r,ry)=>{const g=grp(x,.02,z,s,ry),m=M(c,{roughness:.4});add(new T.BoxGeometry(1,.8,1),m,0,.4,0,g);add(new T.BoxGeometry(1.100,.2,1.100),m,0,.86,0,g);
+  add(new T.BoxGeometry(.2,.97,1.120),r,0,.485,0,g);add(new T.BoxGeometry(1.120,.97,.2),r,0,.485,0,g);
+  [-1,1].forEach(d=>{const b=add(new T.TorusGeometry(.17,.055,10,24),r,d*.19,1.100,0,g);b.rotation.z=d*.5;b.scale.y=.75});return g};
+const gifts=[gift(1.250,1.750,.72,'#d62839',gold,.4),gift(.45,2.250,.5,'#2f6fdb',snow,-.3),gift(-2.050,-1.100,.75,'#ffb627',red,.7),gift(1.100,-2.150,.7,'#8d4fd1',gold,.2)];
+// người tuyết
+const sm=grp(2.200,.0,.35,.78,.35);ball(.62,snow,0,.5,0,sm);ball(.45,snow,0,1.300,0,sm);ball(.34,snow,0,1.920,0,sm);
+[-.12,.12].forEach(x=>ball(.045,dark,x,2,.31,sm));[1.180,1.380].forEach(y=>ball(.05,dark,0,y,.44,sm));
+const nose=add(new T.ConeGeometry(.06,.34,12),M('#ff8a1f'),0,1.910,.46,sm);nose.rotation.x=Math.PI/2;
+const sc=add(new T.TorusGeometry(.32,.085,12,32),red,0,1.640,0,sm);sc.rotation.x=Math.PI/2;add(new T.BoxGeometry(.15,.5,.07),red,.17,1.400,.42,sm).rotation.x=-.15;
+add(new T.CylinderGeometry(.42,.42,.05,28),dark,0,2.180,0,sm);add(new T.CylinderGeometry(.26,.28,.42,28),dark,0,2.400,0,sm);add(new T.CylinderGeometry(.287,.287,.1,28),red,0,2.260,0,sm);
+[-1,1].forEach(d=>{const a=add(new T.CylinderGeometry(.03,.04,.75,8),wood,d*.7,1.450,0,sm);a.rotation.z=-d*1});
+// bánh gừng
+const gb=grp(-1.750,.12,1.500,.82,-.35),ck=M('#b4672f',{roughness:.85}),disc=(r,x,y)=>{const o=add(new T.CylinderGeometry(r,r,.24,32),ck,x,y,0,gb);o.rotation.x=Math.PI/2;return o};
+const limb=(x1,y1,x2,y2,r)=>{const L=Math.hypot(x2-x1,y2-y1),o=add(new T.BoxGeometry(r*2,L,.24),ck,(x1+x2)/2,(y1+y2)/2,0,gb);o.rotation.z=-Math.atan2(x2-x1,y2-y1);disc(r,x2,y2)};
+disc(.42,0,1.620);disc(.36,0,.98);disc(.3,0,.72);limb(0,1.120,-.6,1.250,.16);limb(0,1.120,.6,1.250,.16);limb(-.1,.7,-.3,.17,.18);limb(.1,.7,.3,.17,.18);
+[-.14,.14].forEach(x=>ball(.05,dark,x,1.700,.13,gb));[.72,.95].forEach(y=>ball(.055,snow,0,y,.13,gb));
+const sml=add(new T.TorusGeometry(.17,.028,8,24,Math.PI),snow,0,1.590,.13,gb);sml.rotation.z=Math.PI;
+[-1,1].forEach(d=>{const b=add(new T.ConeGeometry(.13,.24,16),red,d*.13,1.200,.17,gb);b.rotation.z=d*Math.PI/2;b.scale.z=.6;add(new T.BoxGeometry(.05,.3,.05),snow,d*.56,1.240,.12,gb);add(new T.BoxGeometry(.32,.05,.05),snow,d*.27,.26,.12,gb)});ball(.065,red,0,1.200,.17,gb);
+// kẹo gậy
+const k=document.createElement('canvas');k.width=k.height=64;const x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,64,64);x.strokeStyle='#d62839';x.lineWidth=20;for(const o of[-64,0,64]){x.beginPath();x.moveTo(o-10,74);x.lineTo(o+74,-10);x.stroke()}
+const tx=new T.CanvasTexture(k);tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.repeat.set(9,1);tx.encoding=T.sRGBEncoding;
+const V=(a,b)=>new T.Vector3(a,b,0),cane=new T.TubeGeometry(new T.CatmullRomCurve3([V(0,0),V(0,.5),V(0,1),V(.07,1.250),V(.25,1.340),V(.43,1.250),V(.48,1.050)]),50,.075,14);
+[[-2.700,.35,.3,.9],[2.500,-1.300,-.6,.9],[-.45,2.650,.2,.62]].forEach(([a,b,r,s])=>{const g=grp(a,-.02,b,s,r);add(cane,new T.MeshStandardMaterial({map:tx,roughness:.3}),0,0,0,g)});
+// tuyết và hạt vui
+const dot=document.createElement('canvas');dot.width=dot.height=32;const dx=dot.getContext('2d'),gr=dx.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,'#fff');gr.addColorStop(.5,'#fffc');gr.addColorStop(1,'#fff0');dx.fillStyle=gr;dx.fillRect(0,0,32,32);
+const dt=new T.CanvasTexture(dot),r=Math.random,pts=(n,f,o)=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*3).map((_,i)=>f(i%3)),3));const p=new T.Points(g,new T.PointsMaterial({map:dt,transparent:true,depthWrite:false,...o}));p.frustumCulled=false;S.add(p);return p};
+const fl=pts(260,i=>i===1?r()*8-.6:(r()-.5)*9,{size:.13}),fp=fl.geometry.attributes.position;
+const cf=pts(90,()=>0,{size:.24,color:0xffd45e,opacity:0}),cp=cf.geometry.attributes.position,vel=[];let life=0;
+self.cheer=()=>{life=1.600;for(let i=0;i<90;i++){cp.setXYZ(i,0,4.500,0);const a=r()*6.283,s=r()*3;vel[i]=[Math.sin(a)*s,r()*3,Math.cos(a)*s]}};
+const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const d=Math.max(13.500,10.800/cam.aspect);cam.position.set(0,3.700*d/13.500,d);cam.lookAt(0,2.450,0);cam.updateProjectionMatrix()};
+const ro=new ResizeObserver(()=>{size();R.render(S,cam)});ro.observe(cv);size();
+let drag=null,sp=0,rot=0,seen=true;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+cv.addEventListener('pointerdown',e=>{drag=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(drag===null)return;sp=(e.clientX-drag)*.011;rot+=sp;drag=e.clientX});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>drag=null);
+const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(cv);
+let last=0,clock=0;
+const loop=now=>{requestAnimationFrame(loop);const dt=Math.min((now-last)/1000,.05);last=now;if(!seen||document.hidden)return;clock+=dt;const c=calm?0:clock;
+  if(drag===null){rot+=sp;sp*=.94}
+  G.rotation.y=rot+Math.sin(c*.45)*.38;star.rotation.y=c*1.200;
+  for(const[m,o]of lights)m.emissiveIntensity=.3+.35*(1+Math.sin(c*2.500+o));
+  gb.rotation.z=Math.sin(c*2.200)*.06;sm.rotation.z=Math.sin(c*1.600)*.03;gifts[0].position.y=.02+Math.max(0,Math.sin(c*2.400))**6*.22;
+  if(!calm)for(let i=0;i<fp.count;i++){let y=fp.getY(i)-dt*(.45+i%5*.12);if(y<-.6)y=7.400;fp.setY(i,y);fp.setX(i,fp.getX(i)+Math.sin(clock+i)*.0025)}
+  fp.needsUpdate=true;
+  if(life>0){life-=dt;cf.material.opacity=Math.max(0,life/1.600);for(let i=0;i<90;i++){const v=vel[i];v[1]-=dt*3.500;cp.setXYZ(i,cp.getX(i)+v[0]*dt,cp.getY(i)+v[1]*dt,cp.getZ(i)+v[2]*dt)}cp.needsUpdate=true}
+  R.render(S,cam)};
+requestAnimationFrame(loop);
+};
+try{if(!T)throw 0;start()}catch(e){console.error(e);document.querySelector('.hero').style.cssText='height:190px;min-height:0';cv.remove();document.getElementById('tip').textContent='Có một lời chúc gửi đến bạn'}
+}</script>
+</body></html>
